@@ -1,0 +1,1997 @@
+[
+ {
+  "id": "abyss",
+  "name": "Abyss",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/abyss.webp",
+  "full": "WWE/Roster/Legends/full/abyss.webp"
+ },
+ {
+  "id": "adampearce",
+  "name": "Adam Pearce",
+  "group": "General Manager",
+  "torso": "WWE/General Manager/torso/adampearce.webp",
+  "full": "WWE/General Manager/full/adampearce.webp"
+ },
+ {
+  "id": "afa",
+  "name": "Afa",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/afa.webp",
+  "full": "WWE/Roster/Legends/full/afa.webp"
+ },
+ {
+  "id": "ajlee",
+  "name": "AJ Lee",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ajlee.webp",
+  "full": "WWE/Roster/Active/full/ajlee.webp"
+ },
+ {
+  "id": "ajstyles",
+  "name": "AJ Styles",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ajstyles.webp",
+  "full": "WWE/Roster/Active/full/ajstyles.webp"
+ },
+ {
+  "id": "akiratozawa",
+  "name": "Akira Tozawa",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/akiratozawa.webp",
+  "full": "WWE/Roster/Active/full/akiratozawa.webp"
+ },
+ {
+  "id": "aleisterblack",
+  "name": "Aleister Black",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/aleisterblack.webp",
+  "full": "WWE/Roster/Active/full/aleisterblack.webp"
+ },
+ {
+  "id": "alexshelley",
+  "name": "Alex Shelley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/alexshelley.webp",
+  "full": "WWE/Roster/Active/full/alexshelley.webp"
+ },
+ {
+  "id": "alexabliss",
+  "name": "Alexa Bliss",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/alexabliss.webp",
+  "full": "WWE/Roster/Active/full/alexabliss.webp"
+ },
+ {
+  "id": "alundrablayze",
+  "name": "Alundra Blayze",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/alundrablayze.webp",
+  "full": "WWE/Roster/Legends/full/alundrablayze.webp"
+ },
+ {
+  "id": "andrechase",
+  "name": "Andre Chase",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/andrechase.webp",
+  "full": "WWE/Roster/Active/full/andrechase.webp"
+ },
+ {
+  "id": "andrethegiant",
+  "name": "Andre The Giant",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/andrethegiant.webp",
+  "full": "WWE/Roster/Legends/full/andrethegiant.webp"
+ },
+ {
+  "id": "angel",
+  "name": "Angel",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/angel.webp",
+  "full": "WWE/Roster/Active/full/angel.webp"
+ },
+ {
+  "id": "angelodawkins",
+  "name": "Angelo Dawkins",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/angelodawkins.webp",
+  "full": "WWE/Roster/Active/full/angelodawkins.webp"
+ },
+ {
+  "id": "apollocrews",
+  "name": "Apollo Crews",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/apollocrews.webp",
+  "full": "WWE/Roster/Active/full/apollocrews.webp"
+ },
+ {
+  "id": "armandoestrada",
+  "name": "Armando Estrada",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/armandoestrada.webp",
+  "full": "WWE/Roster/Legends/full/armandoestrada.webp"
+ },
+ {
+  "id": "asuka",
+  "name": "Asuka",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/asuka.webp",
+  "full": "WWE/Roster/Active/full/asuka.webp"
+ },
+ {
+  "id": "austintheory",
+  "name": "Austin Theory",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/austintheory.webp",
+  "full": "WWE/Roster/Active/full/austintheory.webp"
+ },
+ {
+  "id": "ava",
+  "name": "Ava",
+  "group": "General Manager",
+  "torso": "WWE/General Manager/torso/ava.webp",
+  "full": "WWE/General Manager/full/ava.webp"
+ },
+ {
+  "id": "ax",
+  "name": "Ax",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/ax.webp",
+  "full": "WWE/Roster/Legends/full/ax.webp"
+ },
+ {
+  "id": "axiom",
+  "name": "Axiom",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/axiom.webp",
+  "full": "WWE/Roster/Active/full/axiom.webp"
+ },
+ {
+  "id": "bfab",
+  "name": "B-Fab",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bfab.webp",
+  "full": "WWE/Roster/Active/full/bfab.webp"
+ },
+ {
+  "id": "bambambigelow",
+  "name": "Bam Bam Bigelow",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bambambigelow.webp",
+  "full": "WWE/Roster/Legends/full/bambambigelow.webp"
+ },
+ {
+  "id": "batista",
+  "name": "Batista",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/batista.webp",
+  "full": "WWE/Roster/Legends/full/batista.webp"
+ },
+ {
+  "id": "bayley",
+  "name": "Bayley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bayley.webp",
+  "full": "WWE/Roster/Active/full/bayley.webp"
+ },
+ {
+  "id": "beckylynch",
+  "name": "Becky Lynch",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/beckylynch.webp",
+  "full": "WWE/Roster/Active/full/beckylynch.webp"
+ },
+ {
+  "id": "berto",
+  "name": "Berto",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/berto.webp",
+  "full": "WWE/Roster/Active/full/berto.webp"
+ },
+ {
+  "id": "biancabelair",
+  "name": "Bianca Belair",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/biancabelair.webp",
+  "full": "WWE/Roster/Active/full/biancabelair.webp"
+ },
+ {
+  "id": "bige",
+  "name": "Big E",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bige.webp",
+  "full": "WWE/Roster/Active/full/bige.webp"
+ },
+ {
+  "id": "bigpoppapump",
+  "name": "\"Big Poppa Pump\" Scott Steiner",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bigpoppapump.webp",
+  "full": "WWE/Roster/Legends/full/bigpoppapump.webp"
+ },
+ {
+  "id": "billygraham",
+  "name": "Billy Graham",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/billygraham.webp",
+  "full": "WWE/Roster/Legends/full/billygraham.webp"
+ },
+ {
+  "id": "billygunn",
+  "name": "Billy Gunn",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/billygunn.webp",
+  "full": "WWE/Roster/Legends/full/billygunn.webp"
+ },
+ {
+  "id": "blakemonroe",
+  "name": "Blake Monroe",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/blakemonroe.webp",
+  "full": "WWE/Roster/Active/full/blakemonroe.webp"
+ },
+ {
+  "id": "bobbyheenan",
+  "name": "Bobby Heenan",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bobbyheenan.webp",
+  "full": "WWE/Roster/Legends/full/bobbyheenan.webp"
+ },
+ {
+  "id": "boogeyman",
+  "name": "Boogeyman",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/boogeyman.webp",
+  "full": "WWE/Roster/Legends/full/boogeyman.webp"
+ },
+ {
+  "id": "bookert",
+  "name": "Booker T",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bookert.webp",
+  "full": "WWE/Roster/Legends/full/bookert.webp"
+ },
+ {
+  "id": "braywyatt",
+  "name": "Bray Wyatt",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/braywyatt.webp",
+  "full": "WWE/Roster/Active/full/braywyatt.webp"
+ },
+ {
+  "id": "brethart",
+  "name": "Bret Hart",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/brethart.webp",
+  "full": "WWE/Roster/Legends/full/brethart.webp"
+ },
+ {
+  "id": "brianpillman",
+  "name": "Brian Pillman",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/brianpillman.webp",
+  "full": "WWE/Roster/Legends/full/brianpillman.webp"
+ },
+ {
+  "id": "briebella",
+  "name": "Brie Bella",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/briebella.webp",
+  "full": "WWE/Roster/Active/full/briebella.webp"
+ },
+ {
+  "id": "britishbulldog",
+  "name": "British Bulldog",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/britishbulldog.webp",
+  "full": "WWE/Roster/Legends/full/britishbulldog.webp"
+ },
+ {
+  "id": "brocklesnar",
+  "name": "Brock Lesnar",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/brocklesnar.webp",
+  "full": "WWE/Roster/Active/full/brocklesnar.webp"
+ },
+ {
+  "id": "bronbreakker",
+  "name": "Bron Breakker",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bronbreakker.webp",
+  "full": "WWE/Roster/Active/full/bronbreakker.webp"
+ },
+ {
+  "id": "bronsonreed",
+  "name": "Bronson Reed",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bronsonreed.webp",
+  "full": "WWE/Roster/Active/full/bronsonreed.webp"
+ },
+ {
+  "id": "brooksjensen",
+  "name": "Brooks Jensen",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/brooksjensen.webp",
+  "full": "WWE/Roster/Active/full/brooksjensen.webp"
+ },
+ {
+  "id": "brotherlove",
+  "name": "Brother Love",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/brotherlove.webp",
+  "full": "WWE/Roster/Legends/full/brotherlove.webp"
+ },
+ {
+  "id": "brutuscreed",
+  "name": "Brutus Creed",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/brutuscreed.webp",
+  "full": "WWE/Roster/Active/full/brutuscreed.webp"
+ },
+ {
+  "id": "bubbaraydudley",
+  "name": "Bubba Ray Dudley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bubbaraydudley.webp",
+  "full": "WWE/Roster/Legends/full/bubbaraydudley.webp"
+ },
+ {
+  "id": "bullnakano",
+  "name": "Bull Nakano",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/bullnakano.webp",
+  "full": "WWE/Roster/Legends/full/bullnakano.webp"
+ },
+ {
+  "id": "cactusjack",
+  "name": "Cactus Jack",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/cactusjack.webp",
+  "full": "WWE/Roster/Legends/full/cactusjack.webp"
+ },
+ {
+  "id": "candicelerae",
+  "name": "Candice LeRae",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/candicelerae.webp",
+  "full": "WWE/Roster/Active/full/candicelerae.webp"
+ },
+ {
+  "id": "captainloualbano",
+  "name": "Captain Lou Albano",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/captainloualbano.webp",
+  "full": "WWE/Roster/Legends/full/captainloualbano.webp"
+ },
+ {
+  "id": "carmelohayes",
+  "name": "Carmelo Hayes",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/carmelohayes.webp",
+  "full": "WWE/Roster/Active/full/carmelohayes.webp"
+ },
+ {
+  "id": "chadgable",
+  "name": "Chad Gable",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/chadgable.webp",
+  "full": "WWE/Roster/Active/full/chadgable.webp"
+ },
+ {
+  "id": "channinglorenzo",
+  "name": "Channing Lorenzo",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/channinglorenzo.webp",
+  "full": "WWE/Roster/Active/full/channinglorenzo.webp"
+ },
+ {
+  "id": "charliedempsey",
+  "name": "Charlie Dempsey",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/charliedempsey.webp",
+  "full": "WWE/Roster/Active/full/charliedempsey.webp"
+ },
+ {
+  "id": "charlotteflair",
+  "name": "Charlotte Flair",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/charlotteflair.webp",
+  "full": "WWE/Roster/Active/full/charlotteflair.webp"
+ },
+ {
+  "id": "chelseagreen",
+  "name": "Chelsea Green",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/chelseagreen.webp",
+  "full": "WWE/Roster/Active/full/chelseagreen.webp"
+ },
+ {
+  "id": "chrissabin",
+  "name": "Chris Sabin",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/chrissabin.webp",
+  "full": "WWE/Roster/Active/full/chrissabin.webp"
+ },
+ {
+  "id": "chyna",
+  "name": "Chyna",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/chyna.webp",
+  "full": "WWE/Roster/Legends/full/chyna.webp"
+ },
+ {
+  "id": "cmpunk",
+  "name": "CM Punk",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/cmpunk.webp",
+  "full": "WWE/Roster/Active/full/cmpunk.webp"
+ },
+ {
+  "id": "codyrhodes",
+  "name": "Cody Rhodes",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/codyrhodes.webp",
+  "full": "WWE/Roster/Active/full/codyrhodes.webp"
+ },
+ {
+  "id": "crush",
+  "name": "Crush",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/crush.webp",
+  "full": "WWE/Roster/Legends/full/crush.webp"
+ },
+ {
+  "id": "cruzdeltoro",
+  "name": "Cruz Del Toro",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/cruzdeltoro.webp",
+  "full": "WWE/Roster/Active/full/cruzdeltoro.webp"
+ },
+ {
+  "id": "dvondudley",
+  "name": "D-Von Dudley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dvondudley.webp",
+  "full": "WWE/Roster/Legends/full/dvondudley.webp"
+ },
+ {
+  "id": "dlobrown",
+  "name": "D'Lo Brown",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dlobrown.webp",
+  "full": "WWE/Roster/Legends/full/dlobrown.webp"
+ },
+ {
+  "id": "damianpriest",
+  "name": "Damian Priest",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/damianpriest.webp",
+  "full": "WWE/Roster/Active/full/damianpriest.webp"
+ },
+ {
+  "id": "demonfinnbalor",
+  "name": "Demon Finn Bálor",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/demonfinnbalor.webp",
+  "full": "WWE/Roster/Legends/full/demonfinnbalor.webp"
+ },
+ {
+  "id": "dexterlumis",
+  "name": "Dexter Lumis",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/dexterlumis.webp",
+  "full": "WWE/Roster/Active/full/dexterlumis.webp"
+ },
+ {
+  "id": "diamonddallaspage",
+  "name": "Diamond Dallas Page",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/diamonddallaspage.webp",
+  "full": "WWE/Roster/Legends/full/diamonddallaspage.webp"
+ },
+ {
+  "id": "diesel",
+  "name": "Diesel",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/diesel.webp",
+  "full": "WWE/Roster/Legends/full/diesel.webp"
+ },
+ {
+  "id": "doinktheclown",
+  "name": "Doink The Clown",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/doinktheclown.webp",
+  "full": "WWE/Roster/Legends/full/doinktheclown.webp"
+ },
+ {
+  "id": "dragonlee",
+  "name": "Dragon Lee",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/dragonlee.webp",
+  "full": "WWE/Roster/Active/full/dragonlee.webp"
+ },
+ {
+  "id": "drewmcintyre",
+  "name": "Drew McIntyre",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/drewmcintyre.webp",
+  "full": "WWE/Roster/Active/full/drewmcintyre.webp"
+ },
+ {
+  "id": "dudelove",
+  "name": "Dude Love",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dudelove.webp",
+  "full": "WWE/Roster/Legends/full/dudelove.webp"
+ },
+ {
+  "id": "dustyrhodes",
+  "name": "Dusty Rhodes",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dustyrhodes.webp",
+  "full": "WWE/Roster/Legends/full/dustyrhodes.webp"
+ },
+ {
+  "id": "earthquake",
+  "name": "Earthquake",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/earthquake.webp",
+  "full": "WWE/Roster/Legends/full/earthquake.webp"
+ },
+ {
+  "id": "eddieguerrero",
+  "name": "Eddie Guerrero",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/eddieguerrero.webp",
+  "full": "WWE/Roster/Legends/full/eddieguerrero.webp"
+ },
+ {
+  "id": "elgrandeamericano",
+  "name": "El Grande Americano",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/elgrandeamericano.webp",
+  "full": "WWE/Roster/Active/full/elgrandeamericano.webp"
+ },
+ {
+  "id": "elhijodelvikingo",
+  "name": "El Hijo del Vikingo",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/elhijodelvikingo.webp",
+  "full": "WWE/Roster/Active/full/elhijodelvikingo.webp"
+ },
+ {
+  "id": "eltonprince",
+  "name": "Elton Prince",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/eltonprince.webp",
+  "full": "WWE/Roster/Active/full/eltonprince.webp"
+ },
+ {
+  "id": "ericbischoff",
+  "name": "Eric Bischoff",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/ericbischoff.webp",
+  "full": "WWE/Roster/Legends/full/ericbischoff.webp"
+ },
+ {
+  "id": "erickrowan",
+  "name": "Erick Rowan",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/erickrowan.webp",
+  "full": "WWE/Roster/Active/full/erickrowan.webp"
+ },
+ {
+  "id": "erik",
+  "name": "Erik",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/erik.webp",
+  "full": "WWE/Roster/Active/full/erik.webp"
+ },
+ {
+  "id": "ethanpage",
+  "name": "Ethan Page",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ethanpage.webp",
+  "full": "WWE/Roster/Active/full/ethanpage.webp"
+ },
+ {
+  "id": "evetorres",
+  "name": "Eve Torres",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/evetorres.webp",
+  "full": "WWE/Roster/Legends/full/evetorres.webp"
+ },
+ {
+  "id": "faarooq",
+  "name": "Faarooq",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/faarooq.webp",
+  "full": "WWE/Roster/Legends/full/faarooq.webp"
+ },
+ {
+  "id": "fallonhenley",
+  "name": "Fallon Henley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/fallonhenley.webp",
+  "full": "WWE/Roster/Active/full/fallonhenley.webp"
+ },
+ {
+  "id": "thefiend",
+  "name": "The Fiend",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thefiend.webp",
+  "full": "WWE/Roster/Legends/full/thefiend.webp"
+ },
+ {
+  "id": "finnbalor",
+  "name": "Finn Bálor",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/finnbalor.webp",
+  "full": "WWE/Roster/Active/full/finnbalor.webp"
+ },
+ {
+  "id": "flammer",
+  "name": "Flammer",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/flammer.webp",
+  "full": "WWE/Roster/Active/full/flammer.webp"
+ },
+ {
+  "id": "giulia",
+  "name": "Giulia",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/giulia.webp",
+  "full": "WWE/Roster/Active/full/giulia.webp"
+ },
+ {
+  "id": "goldberg",
+  "name": "Goldberg",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/goldberg.webp",
+  "full": "WWE/Roster/Legends/full/goldberg.webp"
+ },
+ {
+  "id": "graysonwaller",
+  "name": "Grayson Waller",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/graysonwaller.webp",
+  "full": "WWE/Roster/Active/full/graysonwaller.webp"
+ },
+ {
+  "id": "thegreatkhali",
+  "name": "The Great Khali",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thegreatkhali.webp",
+  "full": "WWE/Roster/Legends/full/thegreatkhali.webp"
+ },
+ {
+  "id": "thegreatmuta",
+  "name": "The Great Muta",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thegreatmuta.webp",
+  "full": "WWE/Roster/Legends/full/thegreatmuta.webp"
+ },
+ {
+  "id": "gunther",
+  "name": "Gunther",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/gunther.webp",
+  "full": "WWE/Roster/Active/full/gunther.webp"
+ },
+ {
+  "id": "haku",
+  "name": "Haku",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/haku.webp",
+  "full": "WWE/Roster/Legends/full/haku.webp"
+ },
+ {
+  "id": "hankwalker",
+  "name": "Hank Walker",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/hankwalker.webp",
+  "full": "WWE/Roster/Active/full/hankwalker.webp"
+ },
+ {
+  "id": "honkytonkman",
+  "name": "Honky Tonk Man",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/honkytonkman.webp",
+  "full": "WWE/Roster/Legends/full/honkytonkman.webp"
+ },
+ {
+  "id": "hulkhogan",
+  "name": "Hulk Hogan",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/hulkhogan.webp",
+  "full": "WWE/Roster/Legends/full/hulkhogan.webp"
+ },
+ {
+  "id": "hunterhearsthelmsley",
+  "name": "Hunter Hearst Helmsley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/hunterhearsthelmsley.webp",
+  "full": "WWE/Roster/Legends/full/hunterhearsthelmsley.webp"
+ },
+ {
+  "id": "thehurricane",
+  "name": "The Hurricane",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thehurricane.webp",
+  "full": "WWE/Roster/Legends/full/thehurricane.webp"
+ },
+ {
+  "id": "iljadragunov",
+  "name": "Ilja Dragunov",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/iljadragunov.webp",
+  "full": "WWE/Roster/Active/full/iljadragunov.webp"
+ },
+ {
+  "id": "theironsheik",
+  "name": "The Iron Sheik",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/theironsheik.webp",
+  "full": "WWE/Roster/Legends/full/theironsheik.webp"
+ },
+ {
+  "id": "ivar",
+  "name": "Ivar",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ivar.webp",
+  "full": "WWE/Roster/Active/full/ivar.webp"
+ },
+ {
+  "id": "ivynile",
+  "name": "Ivy Nile",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ivynile.webp",
+  "full": "WWE/Roster/Active/full/ivynile.webp"
+ },
+ {
+  "id": "iyosky",
+  "name": "IYO SKY",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/iyosky.webp",
+  "full": "WWE/Roster/Active/full/iyosky.webp"
+ },
+ {
+  "id": "izzidame",
+  "name": "Izzi Dame",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/izzidame.webp",
+  "full": "WWE/Roster/Active/full/izzidame.webp"
+ },
+ {
+  "id": "jacobfatu",
+  "name": "Jacob Fatu",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jacobfatu.webp",
+  "full": "WWE/Roster/Active/full/jacobfatu.webp"
+ },
+ {
+  "id": "jacyjayne",
+  "name": "Jacy Jayne",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jacyjayne.webp",
+  "full": "WWE/Roster/Active/full/jacyjayne.webp"
+ },
+ {
+  "id": "jadecargill",
+  "name": "Jade Cargill",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jadecargill.webp",
+  "full": "WWE/Roster/Active/full/jadecargill.webp"
+ },
+ {
+  "id": "jaidaparker",
+  "name": "Jaida Parker",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jaidaparker.webp",
+  "full": "WWE/Roster/Active/full/jaidaparker.webp"
+ },
+ {
+  "id": "jamal",
+  "name": "Jamal",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jamal.webp",
+  "full": "WWE/Roster/Legends/full/jamal.webp"
+ },
+ {
+  "id": "jazmynnyx",
+  "name": "Jazmyn Nyx",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jazmynnyx.webp",
+  "full": "WWE/Roster/Active/full/jazmynnyx.webp"
+ },
+ {
+  "id": "jbl",
+  "name": "JBL",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jbl.webp",
+  "full": "WWE/Roster/Legends/full/jbl.webp"
+ },
+ {
+  "id": "jcmateo",
+  "name": "JC Mateo",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jcmateo.webp",
+  "full": "WWE/Roster/Active/full/jcmateo.webp"
+ },
+ {
+  "id": "jdmcdonagh",
+  "name": "JD McDonagh",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jdmcdonagh.webp",
+  "full": "WWE/Roster/Active/full/jdmcdonagh.webp"
+ },
+ {
+  "id": "jevonevans",
+  "name": "Je'Von Evans",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jevonevans.webp",
+  "full": "WWE/Roster/Active/full/jevonevans.webp"
+ },
+ {
+  "id": "jeanpaullevesque",
+  "name": "Jean-Paul Levesque",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jeanpaullevesque.webp",
+  "full": "WWE/Roster/Legends/full/jeanpaullevesque.webp"
+ },
+ {
+  "id": "jeffhardy",
+  "name": "Jeff Hardy",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jeffhardy.webp",
+  "full": "WWE/Roster/Legends/full/jeffhardy.webp"
+ },
+ {
+  "id": "jellyroll",
+  "name": "Jelly Roll",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jellyroll.webp",
+  "full": "WWE/Roster/Active/full/jellyroll.webp"
+ },
+ {
+  "id": "jesseventura",
+  "name": "Jesse Ventura",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jesseventura.webp",
+  "full": "WWE/Roster/Legends/full/jesseventura.webp"
+ },
+ {
+  "id": "jeyuso",
+  "name": "Jey Uso",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jeyuso.webp",
+  "full": "WWE/Roster/Active/full/jeyuso.webp"
+ },
+ {
+  "id": "jimneidhart",
+  "name": "Jim Neidhart",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jimneidhart.webp",
+  "full": "WWE/Roster/Legends/full/jimneidhart.webp"
+ },
+ {
+  "id": "jimmyhart",
+  "name": "Jimmy Hart",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jimmyhart.webp",
+  "full": "WWE/Roster/Legends/full/jimmyhart.webp"
+ },
+ {
+  "id": "jimmyuso",
+  "name": "Jimmy Uso",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jimmyuso.webp",
+  "full": "WWE/Roster/Active/full/jimmyuso.webp"
+ },
+ {
+  "id": "joaquinwilde",
+  "name": "Joaquin Wilde",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/joaquinwilde.webp",
+  "full": "WWE/Roster/Active/full/joaquinwilde.webp"
+ },
+ {
+  "id": "joegacy",
+  "name": "Joe Gacy",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/joegacy.webp",
+  "full": "WWE/Roster/Active/full/joegacy.webp"
+ },
+ {
+  "id": "joehendry",
+  "name": "Joe Hendry",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/joehendry.webp",
+  "full": "WWE/Roster/Active/full/joehendry.webp"
+ },
+ {
+  "id": "johncena",
+  "name": "John Cena",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/johncena.webp",
+  "full": "WWE/Roster/Active/full/johncena.webp"
+ },
+ {
+  "id": "johnnygargano",
+  "name": "Johnny Gargano",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/johnnygargano.webp",
+  "full": "WWE/Roster/Active/full/johnnygargano.webp"
+ },
+ {
+  "id": "jordynnegrace",
+  "name": "Jordynne Grace",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jordynnegrace.webp",
+  "full": "WWE/Roster/Active/full/jordynnegrace.webp"
+ },
+ {
+  "id": "joshbriggs",
+  "name": "Josh Briggs",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/joshbriggs.webp",
+  "full": "WWE/Roster/Active/full/joshbriggs.webp"
+ },
+ {
+  "id": "juliuscreed",
+  "name": "Julius Creed",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/juliuscreed.webp",
+  "full": "WWE/Roster/Active/full/juliuscreed.webp"
+ },
+ {
+  "id": "junkyarddog",
+  "name": "Junkyard Dog",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/junkyarddog.webp",
+  "full": "WWE/Roster/Legends/full/junkyarddog.webp"
+ },
+ {
+  "id": "kairisane",
+  "name": "Kairi Sane",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kairisane.webp",
+  "full": "WWE/Roster/Active/full/kairisane.webp"
+ },
+ {
+  "id": "kane",
+  "name": "Kane",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/kane.webp",
+  "full": "WWE/Roster/Legends/full/kane.webp"
+ },
+ {
+  "id": "karmenpetrovic",
+  "name": "Karmen Petrovic",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/karmenpetrovic.webp",
+  "full": "WWE/Roster/Active/full/karmenpetrovic.webp"
+ },
+ {
+  "id": "kelanijordan",
+  "name": "Kelani Jordan",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kelanijordan.webp",
+  "full": "WWE/Roster/Active/full/kelanijordan.webp"
+ },
+ {
+  "id": "kellykelly",
+  "name": "Kelly Kelly",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/kellykelly.webp",
+  "full": "WWE/Roster/Legends/full/kellykelly.webp"
+ },
+ {
+  "id": "kenshamrock",
+  "name": "Ken Shamrock",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/kenshamrock.webp",
+  "full": "WWE/Roster/Legends/full/kenshamrock.webp"
+ },
+ {
+  "id": "kevinnash",
+  "name": "Kevin Nash",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/kevinnash.webp",
+  "full": "WWE/Roster/Legends/full/kevinnash.webp"
+ },
+ {
+  "id": "kevinowens",
+  "name": "Kevin Owens",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kevinowens.webp",
+  "full": "WWE/Roster/Active/full/kevinowens.webp"
+ },
+ {
+  "id": "kianajames",
+  "name": "Kiana James",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kianajames.webp",
+  "full": "WWE/Roster/Active/full/kianajames.webp"
+ },
+ {
+  "id": "kitwilson",
+  "name": "Kit Wilson",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kitwilson.webp",
+  "full": "WWE/Roster/Active/full/kitwilson.webp"
+ },
+ {
+  "id": "kofikingston",
+  "name": "Kofi Kingston",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/kofikingston.webp",
+  "full": "WWE/Roster/Active/full/kofikingston.webp"
+ },
+ {
+  "id": "kurtangle",
+  "name": "Kurt Angle",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/kurtangle.webp",
+  "full": "WWE/Roster/Legends/full/kurtangle.webp"
+ },
+ {
+  "id": "laknight",
+  "name": "LA Knight",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/laknight.webp",
+  "full": "WWE/Roster/Active/full/laknight.webp"
+ },
+ {
+  "id": "laparka",
+  "name": "La Parka",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/laparka.webp",
+  "full": "WWE/Roster/Active/full/laparka.webp"
+ },
+ {
+  "id": "ladyshani",
+  "name": "Lady Shani",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ladyshani.webp",
+  "full": "WWE/Roster/Active/full/ladyshani.webp"
+ },
+ {
+  "id": "lashlegend",
+  "name": "Lash Legend",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/lashlegend.webp",
+  "full": "WWE/Roster/Active/full/lashlegend.webp"
+ },
+ {
+  "id": "lexluger",
+  "name": "Lex Luger",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/lexluger.webp",
+  "full": "WWE/Roster/Legends/full/lexluger.webp"
+ },
+ {
+  "id": "lexisking",
+  "name": "Lexis King",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/lexisking.webp",
+  "full": "WWE/Roster/Active/full/lexisking.webp"
+ },
+ {
+  "id": "lita",
+  "name": "Lita",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/lita.webp",
+  "full": "WWE/Roster/Legends/full/lita.webp"
+ },
+ {
+  "id": "livmorgan",
+  "name": "Liv Morgan",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/livmorgan.webp",
+  "full": "WWE/Roster/Active/full/livmorgan.webp"
+ },
+ {
+  "id": "loganpaul",
+  "name": "Logan Paul",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/loganpaul.webp",
+  "full": "WWE/Roster/Active/full/loganpaul.webp"
+ },
+ {
+  "id": "lolavice",
+  "name": "Lola Vice",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/lolavice.webp",
+  "full": "WWE/Roster/Active/full/lolavice.webp"
+ },
+ {
+  "id": "ludwigkaiser",
+  "name": "Ludwig Kaiser",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ludwigkaiser.webp",
+  "full": "WWE/Roster/Active/full/ludwigkaiser.webp"
+ },
+ {
+  "id": "lyravalkyria",
+  "name": "Lyra Valkyria",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/lyravalkyria.webp",
+  "full": "WWE/Roster/Active/full/lyravalkyria.webp"
+ },
+ {
+  "id": "randysavage",
+  "name": "Randy Savage",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/randysavage.webp",
+  "full": "WWE/Roster/Legends/full/randysavage.webp"
+ },
+ {
+  "id": "mankind",
+  "name": "Mankind",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mankind.webp",
+  "full": "WWE/Roster/Legends/full/mankind.webp"
+ },
+ {
+  "id": "markhenry",
+  "name": "Mark Henry",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/markhenry.webp",
+  "full": "WWE/Roster/Legends/full/markhenry.webp"
+ },
+ {
+  "id": "maryse",
+  "name": "Maryse",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/maryse.webp",
+  "full": "WWE/Roster/Active/full/maryse.webp"
+ },
+ {
+  "id": "mattcardona",
+  "name": "Matt Cardona",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/mattcardona.webp",
+  "full": "WWE/Roster/Active/full/mattcardona.webp"
+ },
+ {
+  "id": "matthardy",
+  "name": "Matt Hardy",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/matthardy.webp",
+  "full": "WWE/Roster/Legends/full/matthardy.webp"
+ },
+ {
+  "id": "maxxinedupri",
+  "name": "Maxxine Dupri",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/maxxinedupri.webp",
+  "full": "WWE/Roster/Active/full/maxxinedupri.webp"
+ },
+ {
+  "id": "michellemccool",
+  "name": "Michelle McCool",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/michellemccool.webp",
+  "full": "WWE/Roster/Legends/full/michellemccool.webp"
+ },
+ {
+  "id": "michin",
+  "name": "Michin",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/michin.webp",
+  "full": "WWE/Roster/Active/full/michin.webp"
+ },
+ {
+  "id": "mickfoley",
+  "name": "Mick Foley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mickfoley.webp",
+  "full": "WWE/Roster/Legends/full/mickfoley.webp"
+ },
+ {
+  "id": "misselizabeth",
+  "name": "Miss Elizabeth",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/misselizabeth.webp",
+  "full": "WWE/Roster/Legends/full/misselizabeth.webp"
+ },
+ {
+  "id": "themiz",
+  "name": "The Miz",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/themiz.webp",
+  "full": "WWE/Roster/Active/full/themiz.webp"
+ },
+ {
+  "id": "mollyholly",
+  "name": "Molly Holly",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mollyholly.webp",
+  "full": "WWE/Roster/Legends/full/mollyholly.webp"
+ },
+ {
+  "id": "montezford",
+  "name": "Montez Ford",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/montezford.webp",
+  "full": "WWE/Roster/Active/full/montezford.webp"
+ },
+ {
+  "id": "mosh",
+  "name": "Mosh",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mosh.webp",
+  "full": "WWE/Roster/Legends/full/mosh.webp"
+ },
+ {
+  "id": "mrfuji",
+  "name": "Mr. Fuji",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mrfuji.webp",
+  "full": "WWE/Roster/Legends/full/mrfuji.webp"
+ },
+ {
+  "id": "mriguana",
+  "name": "Mr. Iguana",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/mriguana.webp",
+  "full": "WWE/Roster/Active/full/mriguana.webp"
+ },
+ {
+  "id": "mrperfect",
+  "name": "Mr. Perfect",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/mrperfect.webp",
+  "full": "WWE/Roster/Legends/full/mrperfect.webp"
+ },
+ {
+  "id": "paulorndorff",
+  "name": "Paul Orndorff",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/paulorndorff.webp",
+  "full": "WWE/Roster/Legends/full/paulorndorff.webp"
+ },
+ {
+  "id": "mylesborne",
+  "name": "Myles Borne",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/mylesborne.webp",
+  "full": "WWE/Roster/Active/full/mylesborne.webp"
+ },
+ {
+  "id": "naomi",
+  "name": "Naomi",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/naomi.webp",
+  "full": "WWE/Roster/Active/full/naomi.webp"
+ },
+ {
+  "id": "natalya",
+  "name": "Natalya",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/natalya.webp",
+  "full": "WWE/Roster/Active/full/natalya.webp"
+ },
+ {
+  "id": "nathanfrazer",
+  "name": "Nathan Frazer",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/nathanfrazer.webp",
+  "full": "WWE/Roster/Active/full/nathanfrazer.webp"
+ },
+ {
+  "id": "newjack",
+  "name": "New Jack",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/newjack.webp",
+  "full": "WWE/Roster/Legends/full/newjack.webp"
+ },
+ {
+  "id": "niajax",
+  "name": "Nia Jax",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/niajax.webp",
+  "full": "WWE/Roster/Active/full/niajax.webp"
+ },
+ {
+  "id": "nickaldis",
+  "name": "Nick Aldis",
+  "group": "General Manager",
+  "torso": "WWE/General Manager/torso/nickaldis.webp",
+  "full": "WWE/General Manager/full/nickaldis.webp"
+ },
+ {
+  "id": "nikkibella",
+  "name": "Nikki Bella",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/nikkibella.webp",
+  "full": "WWE/Roster/Active/full/nikkibella.webp"
+ },
+ {
+  "id": "nikkicross",
+  "name": "Nikki Cross",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/nikkicross.webp",
+  "full": "WWE/Roster/Active/full/nikkicross.webp"
+ },
+ {
+  "id": "nikkitalyons",
+  "name": "Nikkita Lyons",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/nikkitalyons.webp",
+  "full": "WWE/Roster/Active/full/nikkitalyons.webp"
+ },
+ {
+  "id": "noamdar",
+  "name": "Noam Dar",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/noamdar.webp",
+  "full": "WWE/Roster/Active/full/noamdar.webp"
+ },
+ {
+  "id": "obafemi",
+  "name": "Oba Femi",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/obafemi.webp",
+  "full": "WWE/Roster/Active/full/obafemi.webp"
+ },
+ {
+  "id": "octagonjr",
+  "name": "Octagon Jr.",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/octagonjr.webp",
+  "full": "WWE/Roster/Active/full/octagonjr.webp"
+ },
+ {
+  "id": "omos",
+  "name": "Omos",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/omos.webp",
+  "full": "WWE/Roster/Active/full/omos.webp"
+ },
+ {
+  "id": "elgrandeamericanooriginal",
+  "name": "\"Original\" El Grande Americano",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/elgrandeamericanooriginal.webp",
+  "full": "WWE/Roster/Active/full/elgrandeamericanooriginal.webp"
+ },
+ {
+  "id": "otis",
+  "name": "Otis",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/otis.webp",
+  "full": "WWE/Roster/Active/full/otis.webp"
+ },
+ {
+  "id": "pagano",
+  "name": "Pagano",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/pagano.webp",
+  "full": "WWE/Roster/Active/full/pagano.webp"
+ },
+ {
+  "id": "patmcafee",
+  "name": "Pat McAfee",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/patmcafee.webp",
+  "full": "WWE/Roster/Active/full/patmcafee.webp"
+ },
+ {
+  "id": "paulbearer",
+  "name": "Paul Bearer",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/paulbearer.webp",
+  "full": "WWE/Roster/Legends/full/paulbearer.webp"
+ },
+ {
+  "id": "paulheyman",
+  "name": "Paul Heyman",
+  "group": "Managers",
+  "torso": "WWE/Roster/Managers/torso/paulheyman.webp",
+  "full": "WWE/Roster/Managers/full/paulheyman.webp"
+ },
+ {
+  "id": "penta",
+  "name": "Penta",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/penta.webp",
+  "full": "WWE/Roster/Active/full/penta.webp"
+ },
+ {
+  "id": "petedunne",
+  "name": "Pete Dunne",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/petedunne.webp",
+  "full": "WWE/Roster/Active/full/petedunne.webp"
+ },
+ {
+  "id": "psychoclown",
+  "name": "Psycho Clown",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/psychoclown.webp",
+  "full": "WWE/Roster/Active/full/psychoclown.webp"
+ },
+ {
+  "id": "rtruth",
+  "name": "R-Truth",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/rtruth.webp",
+  "full": "WWE/Roster/Active/full/rtruth.webp"
+ },
+ {
+  "id": "randyorton",
+  "name": "Randy Orton",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/randyorton.webp",
+  "full": "WWE/Roster/Active/full/randyorton.webp"
+ },
+ {
+  "id": "raquelrodriguez",
+  "name": "Raquel Rodriguez",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/raquelrodriguez.webp",
+  "full": "WWE/Roster/Active/full/raquelrodriguez.webp"
+ },
+ {
+  "id": "rickrude",
+  "name": "Rick Rude",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/rickrude.webp",
+  "full": "WWE/Roster/Legends/full/rickrude.webp"
+ },
+ {
+  "id": "razorramon",
+  "name": "Razor Ramon",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/razorramon.webp",
+  "full": "WWE/Roster/Legends/full/razorramon.webp"
+ },
+ {
+  "id": "reyfenix",
+  "name": "Rey Fénix",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/reyfenix.webp",
+  "full": "WWE/Roster/Active/full/reyfenix.webp"
+ },
+ {
+  "id": "reymysterio",
+  "name": "Rey Mysterio",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/reymysterio.webp",
+  "full": "WWE/Roster/Active/full/reymysterio.webp"
+ },
+ {
+  "id": "rhearipley",
+  "name": "Rhea Ripley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/rhearipley.webp",
+  "full": "WWE/Roster/Active/full/rhearipley.webp"
+ },
+ {
+  "id": "ricksteiner",
+  "name": "Rick Steiner",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/ricksteiner.webp",
+  "full": "WWE/Roster/Legends/full/ricksteiner.webp"
+ },
+ {
+  "id": "rickysaints",
+  "name": "Ricky Saints",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/rickysaints.webp",
+  "full": "WWE/Roster/Active/full/rickysaints.webp"
+ },
+ {
+  "id": "ridgeholland",
+  "name": "Ridge Holland",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ridgeholland.webp",
+  "full": "WWE/Roster/Active/full/ridgeholland.webp"
+ },
+ {
+  "id": "rikishi",
+  "name": "Rikishi",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/rikishi.webp",
+  "full": "WWE/Roster/Legends/full/rikishi.webp"
+ },
+ {
+  "id": "roaddogg",
+  "name": "Road Dogg",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/roaddogg.webp",
+  "full": "WWE/Roster/Legends/full/roaddogg.webp"
+ },
+ {
+  "id": "robvandam",
+  "name": "Rob Van Dam",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/robvandam.webp",
+  "full": "WWE/Roster/Legends/full/robvandam.webp"
+ },
+ {
+  "id": "therock",
+  "name": "The Rock",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/therock.webp",
+  "full": "WWE/Roster/Legends/full/therock.webp"
+ },
+ {
+  "id": "rockymaivia",
+  "name": "Rocky Maivia",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/rockymaivia.webp",
+  "full": "WWE/Roster/Legends/full/rockymaivia.webp"
+ },
+ {
+  "id": "romanreigns",
+  "name": "Roman Reigns",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/romanreigns.webp",
+  "full": "WWE/Roster/Active/full/romanreigns.webp"
+ },
+ {
+  "id": "rosey",
+  "name": "Rosey",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/rosey.webp",
+  "full": "WWE/Roster/Legends/full/rosey.webp"
+ },
+ {
+  "id": "roddypiper",
+  "name": "Roddy Piper",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/roddypiper.webp",
+  "full": "WWE/Roster/Legends/full/roddypiper.webp"
+ },
+ {
+  "id": "roxanneperez",
+  "name": "Roxanne Perez",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/roxanneperez.webp",
+  "full": "WWE/Roster/Active/full/roxanneperez.webp"
+ },
+ {
+  "id": "roycekeys",
+  "name": "Royce Keys",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/roycekeys.webp",
+  "full": "WWE/Roster/Active/full/roycekeys.webp"
+ },
+ {
+  "id": "rusev",
+  "name": "Rusev",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/rusev.webp",
+  "full": "WWE/Roster/Active/full/rusev.webp"
+ },
+ {
+  "id": "samizayn",
+  "name": "Sami Zayn",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/samizayn.webp",
+  "full": "WWE/Roster/Active/full/samizayn.webp"
+ },
+ {
+  "id": "sandman",
+  "name": "Sandman",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/sandman.webp",
+  "full": "WWE/Roster/Legends/full/sandman.webp"
+ },
+ {
+  "id": "santosescobar",
+  "name": "Santos Escobar",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/santosescobar.webp",
+  "full": "WWE/Roster/Active/full/santosescobar.webp"
+ },
+ {
+  "id": "scotthall",
+  "name": "Scott Hall",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/scotthall.webp",
+  "full": "WWE/Roster/Legends/full/scotthall.webp"
+ },
+ {
+  "id": "scottsteiner",
+  "name": "Scott Steiner",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/scottsteiner.webp",
+  "full": "WWE/Roster/Legends/full/scottsteiner.webp"
+ },
+ {
+  "id": "sensationalsherri",
+  "name": "Sensational Sherri",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/sensationalsherri.webp",
+  "full": "WWE/Roster/Legends/full/sensationalsherri.webp"
+ },
+ {
+  "id": "sethrollins",
+  "name": "Seth Rollins",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/sethrollins.webp",
+  "full": "WWE/Roster/Active/full/sethrollins.webp"
+ },
+ {
+  "id": "shawnmichaels",
+  "name": "Shawn Michaels",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/shawnmichaels.webp",
+  "full": "WWE/Roster/Legends/full/shawnmichaels.webp"
+ },
+ {
+  "id": "shawnspears",
+  "name": "Shawn Spears",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/shawnspears.webp",
+  "full": "WWE/Roster/Active/full/shawnspears.webp"
+ },
+ {
+  "id": "sheamus",
+  "name": "Sheamus",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/sheamus.webp",
+  "full": "WWE/Roster/Active/full/sheamus.webp"
+ },
+ {
+  "id": "shinsukenakamura",
+  "name": "Shinsuke Nakamura",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/shinsukenakamura.webp",
+  "full": "WWE/Roster/Active/full/shinsukenakamura.webp"
+ },
+ {
+  "id": "sidjustice",
+  "name": "Sid Justice",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/sidjustice.webp",
+  "full": "WWE/Roster/Legends/full/sidjustice.webp"
+ },
+ {
+  "id": "sika",
+  "name": "Sika",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/sika.webp",
+  "full": "WWE/Roster/Legends/full/sika.webp"
+ },
+ {
+  "id": "smash",
+  "name": "Smash",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/smash.webp",
+  "full": "WWE/Roster/Legends/full/smash.webp"
+ },
+ {
+  "id": "solruca",
+  "name": "Sol Ruca",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/solruca.webp",
+  "full": "WWE/Roster/Active/full/solruca.webp"
+ },
+ {
+  "id": "solosikoa",
+  "name": "Solo Sikoa",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/solosikoa.webp",
+  "full": "WWE/Roster/Active/full/solosikoa.webp"
+ },
+ {
+  "id": "stacykeibler",
+  "name": "Stacy Keibler",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/stacykeibler.webp",
+  "full": "WWE/Roster/Legends/full/stacykeibler.webp"
+ },
+ {
+  "id": "stephaniemcmahon",
+  "name": "Stephanie McMahon",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/stephaniemcmahon.webp",
+  "full": "WWE/Roster/Legends/full/stephaniemcmahon.webp"
+ },
+ {
+  "id": "stephaniemcmahonhelmsley",
+  "name": "Stephanie McMahon-Helmsley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/stephaniemcmahonhelmsley.webp",
+  "full": "WWE/Roster/Legends/full/stephaniemcmahonhelmsley.webp"
+ },
+ {
+  "id": "stephanievaquer",
+  "name": "Stephanie Vaquer",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/stephanievaquer.webp",
+  "full": "WWE/Roster/Active/full/stephanievaquer.webp"
+ },
+ {
+  "id": "steveaustin",
+  "name": "Steve Austin",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/steveaustin.webp",
+  "full": "WWE/Roster/Legends/full/steveaustin.webp"
+ },
+ {
+  "id": "syxx",
+  "name": "Syxx",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/syxx.webp",
+  "full": "WWE/Roster/Legends/full/syxx.webp"
+ },
+ {
+  "id": "tallatonga",
+  "name": "Talla Tonga",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tallatonga.webp",
+  "full": "WWE/Roster/Active/full/tallatonga.webp"
+ },
+ {
+  "id": "tama",
+  "name": "Tama",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/tama.webp",
+  "full": "WWE/Roster/Legends/full/tama.webp"
+ },
+ {
+  "id": "tamatonga",
+  "name": "Tama Tonga",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tamatonga.webp",
+  "full": "WWE/Roster/Active/full/tamatonga.webp"
+ },
+ {
+  "id": "tankledger",
+  "name": "Tank Ledger",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tankledger.webp",
+  "full": "WWE/Roster/Active/full/tankledger.webp"
+ },
+ {
+  "id": "tatumpaxley",
+  "name": "Tatum Paxley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tatumpaxley.webp",
+  "full": "WWE/Roster/Active/full/tatumpaxley.webp"
+ },
+ {
+  "id": "tavionheights",
+  "name": "Tavion Heights",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tavionheights.webp",
+  "full": "WWE/Roster/Active/full/tavionheights.webp"
+ },
+ {
+  "id": "terryfunk",
+  "name": "Terry Funk",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/terryfunk.webp",
+  "full": "WWE/Roster/Legends/full/terryfunk.webp"
+ },
+ {
+  "id": "theahail",
+  "name": "Thea Hail",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/theahail.webp",
+  "full": "WWE/Roster/Active/full/theahail.webp"
+ },
+ {
+  "id": "theodorelong",
+  "name": "Theodore Long",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/theodorelong.webp",
+  "full": "WWE/Roster/Legends/full/theodorelong.webp"
+ },
+ {
+  "id": "thrasher",
+  "name": "Thrasher",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thrasher.webp",
+  "full": "WWE/Roster/Legends/full/thrasher.webp"
+ },
+ {
+  "id": "tiffanystratton",
+  "name": "Tiffany Stratton",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tiffanystratton.webp",
+  "full": "WWE/Roster/Active/full/tiffanystratton.webp"
+ },
+ {
+  "id": "titosantana",
+  "name": "Tito Santana",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/titosantana.webp",
+  "full": "WWE/Roster/Legends/full/titosantana.webp"
+ },
+ {
+  "id": "tommasociampa",
+  "name": "Tommaso Ciampa",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tommasociampa.webp",
+  "full": "WWE/Roster/Active/full/tommasociampa.webp"
+ },
+ {
+  "id": "tongaloa",
+  "name": "Tonga Loa",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tongaloa.webp",
+  "full": "WWE/Roster/Active/full/tongaloa.webp"
+ },
+ {
+  "id": "tonydangelo",
+  "name": "Tony D'Angelo",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tonydangelo.webp",
+  "full": "WWE/Roster/Active/full/tonydangelo.webp"
+ },
+ {
+  "id": "torriewilson",
+  "name": "Torrie Wilson",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/torriewilson.webp",
+  "full": "WWE/Roster/Legends/full/torriewilson.webp"
+ },
+ {
+  "id": "trickwilliams",
+  "name": "Trick Williams",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/trickwilliams.webp",
+  "full": "WWE/Roster/Active/full/trickwilliams.webp"
+ },
+ {
+  "id": "tripleh",
+  "name": "Triple H",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/tripleh.webp",
+  "full": "WWE/Roster/Legends/full/tripleh.webp"
+ },
+ {
+  "id": "trishstratus",
+  "name": "Trish Stratus",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/trishstratus.webp",
+  "full": "WWE/Roster/Legends/full/trishstratus.webp"
+ },
+ {
+  "id": "tylerbate",
+  "name": "Tyler Bate",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tylerbate.webp",
+  "full": "WWE/Roster/Active/full/tylerbate.webp"
+ },
+ {
+  "id": "tylerbreeze",
+  "name": "Tyler Breeze",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/tylerbreeze.webp",
+  "full": "WWE/Roster/Active/full/tylerbreeze.webp"
+ },
+ {
+  "id": "typhoon",
+  "name": "Typhoon",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/typhoon.webp",
+  "full": "WWE/Roster/Legends/full/typhoon.webp"
+ },
+ {
+  "id": "ultimatewarrior",
+  "name": "Ultimate Warrior",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/ultimatewarrior.webp",
+  "full": "WWE/Roster/Legends/full/ultimatewarrior.webp"
+ },
+ {
+  "id": "umaga",
+  "name": "Umaga",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/umaga.webp",
+  "full": "WWE/Roster/Legends/full/umaga.webp"
+ },
+ {
+  "id": "unclehowdy",
+  "name": "Uncle Howdy",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/unclehowdy.webp",
+  "full": "WWE/Roster/Active/full/unclehowdy.webp"
+ },
+ {
+  "id": "undertaker",
+  "name": "Undertaker",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/undertaker.webp",
+  "full": "WWE/Roster/Legends/full/undertaker.webp"
+ },
+ {
+  "id": "vader",
+  "name": "Vader",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/vader.webp",
+  "full": "WWE/Roster/Legends/full/vader.webp"
+ },
+ {
+  "id": "victoria",
+  "name": "Victoria",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/victoria.webp",
+  "full": "WWE/Roster/Legends/full/victoria.webp"
+ },
+ {
+  "id": "wadebarrett",
+  "name": "Wade Barrett",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/wadebarrett.webp",
+  "full": "WWE/Roster/Legends/full/wadebarrett.webp"
+ },
+ {
+  "id": "wendychoo",
+  "name": "Wendy Choo",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/wendychoo.webp",
+  "full": "WWE/Roster/Active/full/wendychoo.webp"
+ },
+ {
+  "id": "williamregal",
+  "name": "William Regal",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/williamregal.webp",
+  "full": "WWE/Roster/Legends/full/williamregal.webp"
+ },
+ {
+  "id": "wrensinclair",
+  "name": "Wren Sinclair",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/wrensinclair.webp",
+  "full": "WWE/Roster/Active/full/wrensinclair.webp"
+ },
+ {
+  "id": "xpac",
+  "name": "X-Pac",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/xpac.webp",
+  "full": "WWE/Roster/Legends/full/xpac.webp"
+ },
+ {
+  "id": "xavierwoods",
+  "name": "Xavier Woods",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/xavierwoods.webp",
+  "full": "WWE/Roster/Active/full/xavierwoods.webp"
+ },
+ {
+  "id": "yokozuna",
+  "name": "Yokozuna",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/yokozuna.webp",
+  "full": "WWE/Roster/Legends/full/yokozuna.webp"
+ },
+ {
+  "id": "yoshikiinamura",
+  "name": "Yoshiki Inamura",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/yoshikiinamura.webp",
+  "full": "WWE/Roster/Active/full/yoshikiinamura.webp"
+ },
+ {
+  "id": "zaria",
+  "name": "Zaria",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/zaria.webp",
+  "full": "WWE/Roster/Active/full/zaria.webp"
+ },
+ {
+  "id": "zelinavega",
+  "name": "Zelina Vega",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/zelinavega.webp",
+  "full": "WWE/Roster/Active/full/zelinavega.webp"
+ },
+ {
+  "id": "zoeystark",
+  "name": "Zoey Stark",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/zoeystark.webp",
+  "full": "WWE/Roster/Active/full/zoeystark.webp"
+ }
+]
