@@ -1,0 +1,106 @@
+[
+ {
+  "id": "raw",
+  "name": "RAW",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/raw.webp",
+  "width": 620,
+  "height": 336
+ },
+ {
+  "id": "smackdown",
+  "name": "SmackDown",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/smackdown.webp",
+  "width": 800,
+  "height": 216
+ },
+ {
+  "id": "nxt",
+  "name": "NXT",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/nxt.webp",
+  "width": 775,
+  "height": 289
+ },
+ {
+  "id": "mainevent",
+  "name": "Main Event",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/mainevent.webp",
+  "width": 612,
+  "height": 342
+ },
+ {
+  "id": "aaa",
+  "name": "AAA",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/aaa.webp",
+  "width": 592,
+  "height": 361
+ },
+ {
+  "id": "performancecenter",
+  "name": "Performance Center",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/performancecenter.webp",
+  "width": 501,
+  "height": 176
+ },
+ {
+  "id": "legends",
+  "name": "Legends",
+  "group": "Current",
+  "logo": "WWE/Shows/Logos/legends.webp",
+  "width": 383,
+  "height": 197
+ },
+ {
+  "id": "raw2019",
+  "name": "RAW (2019)",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/raw2019.webp",
+  "width": 800,
+  "height": 565
+ },
+ {
+  "id": "rawruthlessaggression",
+  "name": "RAW (Ruthless Aggression)",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/rawruthlessaggression.webp",
+  "width": 488,
+  "height": 134
+ },
+ {
+  "id": "nxtuk",
+  "name": "NXT UK",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/nxtuk.webp",
+  "width": 188,
+  "height": 205
+ },
+ {
+  "id": "superstars",
+  "name": "Superstars",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/superstars.webp",
+  "width": 426,
+  "height": 180
+ },
+ {
+  "id": "ecw",
+  "name": "ECW",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/ecw.webp",
+  "width": 800,
+  "height": 260
+ },
+ {
+  "id": "wcw",
+  "name": "WCW",
+  "group": "Classic",
+  "logo": "WWE/Shows/Logos/wcw.webp",
+  "width": 800,
+  "height": 273
+ }
+]
