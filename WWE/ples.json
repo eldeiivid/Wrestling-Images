@@ -1,0 +1,370 @@
+[
+ {
+  "id": "royalrumble",
+  "name": "Royal Rumble",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/royalrumble.webp",
+  "width": 620,
+  "height": 257
+ },
+ {
+  "id": "royalrumble2025",
+  "name": "Royal Rumble 2025",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/royalrumble2025.webp",
+  "width": 410,
+  "height": 170
+ },
+ {
+  "id": "eliminationchamber",
+  "name": "Elimination Chamber",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/eliminationchamber.webp",
+  "width": 800,
+  "height": 391
+ },
+ {
+  "id": "eliminationchamber2026",
+  "name": "Elimination Chamber 2026",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/eliminationchamber2026.webp",
+  "width": 620,
+  "height": 257
+ },
+ {
+  "id": "wrestlemania",
+  "name": "WrestleMania",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania.webp",
+  "width": 800,
+  "height": 507
+ },
+ {
+  "id": "wrestlemania42",
+  "name": "WrestleMania 42",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania42.webp",
+  "width": 800,
+  "height": 507
+ },
+ {
+  "id": "wrestlemania40",
+  "name": "WrestleMania XL",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania40.webp",
+  "width": 620,
+  "height": 389
+ },
+ {
+  "id": "wrestlemania37",
+  "name": "WrestleMania 37",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania37.webp",
+  "width": 800,
+  "height": 507
+ },
+ {
+  "id": "wrestlemania34",
+  "name": "WrestleMania 34",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania34.webp",
+  "width": 800,
+  "height": 486
+ },
+ {
+  "id": "wrestlemania33",
+  "name": "WrestleMania 33",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlemania33.webp",
+  "width": 800,
+  "height": 753
+ },
+ {
+  "id": "backlash",
+  "name": "Backlash",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/backlash.webp",
+  "width": 800,
+  "height": 232
+ },
+ {
+  "id": "backlash2026",
+  "name": "Backlash 2026",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/backlash2026.webp",
+  "width": 324,
+  "height": 129
+ },
+ {
+  "id": "saturdaynightsmainevent",
+  "name": "Saturday Night's Main Event",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/saturdaynightsmainevent.webp",
+  "width": 800,
+  "height": 355
+ },
+ {
+  "id": "saturdaynightsmainevent2026",
+  "name": "Saturday Night's Main Event 2026",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/saturdaynightsmainevent2026.webp",
+  "width": 220,
+  "height": 215
+ },
+ {
+  "id": "clashinitaly",
+  "name": "Clash in Italy",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/clashinitaly.webp",
+  "width": 402,
+  "height": 323
+ },
+ {
+  "id": "clashatthecastle",
+  "name": "Clash at the Castle",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/clashatthecastle.webp",
+  "width": 410,
+  "height": 264
+ },
+ {
+  "id": "nightofchampions",
+  "name": "Night of Champions",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/nightofchampions.webp",
+  "width": 800,
+  "height": 332
+ },
+ {
+  "id": "summerslam",
+  "name": "SummerSlam",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/summerslam.webp",
+  "width": 800,
+  "height": 383
+ },
+ {
+  "id": "moneyinthebank",
+  "name": "Money in the Bank",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/moneyinthebank.webp",
+  "width": 800,
+  "height": 438
+ },
+ {
+  "id": "moneyinthebank2026",
+  "name": "Money in the Bank 2026",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/moneyinthebank2026.webp",
+  "width": 739,
+  "height": 498
+ },
+ {
+  "id": "badblood",
+  "name": "Bad Blood",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/badblood.webp",
+  "width": 657,
+  "height": 800
+ },
+ {
+  "id": "crownjewel",
+  "name": "Crown Jewel",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/crownjewel.webp",
+  "width": 800,
+  "height": 330
+ },
+ {
+  "id": "evolution",
+  "name": "Evolution",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/evolution.webp",
+  "width": 800,
+  "height": 357
+ },
+ {
+  "id": "survivorseries",
+  "name": "Survivor Series",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/survivorseries.webp",
+  "width": 800,
+  "height": 352
+ },
+ {
+  "id": "survivorseries2017",
+  "name": "Survivor Series 2017",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/survivorseries2017.webp",
+  "width": 800,
+  "height": 160
+ },
+ {
+  "id": "wrestlepalooza",
+  "name": "Wrestlepalooza",
+  "group": "Current",
+  "logo": "WWE/PLE/Logos/wrestlepalooza.webp",
+  "width": 447,
+  "height": 198
+ },
+ {
+  "id": "standanddeliver",
+  "name": "NXT Stand & Deliver",
+  "group": "NXT",
+  "logo": "WWE/PLE/Logos/standanddeliver.webp",
+  "width": 800,
+  "height": 345
+ },
+ {
+  "id": "nxtheatwave",
+  "name": "NXT Heatwave",
+  "group": "NXT",
+  "logo": "WWE/PLE/Logos/nxtheatwave.webp",
+  "width": 410,
+  "height": 299
+ },
+ {
+  "id": "nxtdeadline",
+  "name": "NXT Deadline",
+  "group": "NXT",
+  "logo": "WWE/PLE/Logos/nxtdeadline.webp",
+  "width": 698,
+  "height": 259
+ },
+ {
+  "id": "nxtgoldrush",
+  "name": "NXT Gold Rush",
+  "group": "NXT",
+  "logo": "WWE/PLE/Logos/nxtgoldrush.webp",
+  "width": 800,
+  "height": 459
+ },
+ {
+  "id": "nxttakeover31",
+  "name": "NXT TakeOver 31",
+  "group": "NXT",
+  "logo": "WWE/PLE/Logos/nxttakeover31.webp",
+  "width": 800,
+  "height": 351
+ },
+ {
+  "id": "extremerules",
+  "name": "Extreme Rules",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/extremerules.webp",
+  "width": 600,
+  "height": 600
+ },
+ {
+  "id": "hellinacell",
+  "name": "Hell in a Cell",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/hellinacell.webp",
+  "width": 800,
+  "height": 205
+ },
+ {
+  "id": "tlc",
+  "name": "TLC: Tables, Ladders & Chairs",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/tlc.webp",
+  "width": 796,
+  "height": 291
+ },
+ {
+  "id": "fastlane",
+  "name": "Fastlane",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/fastlane.webp",
+  "width": 410,
+  "height": 115
+ },
+ {
+  "id": "battleground",
+  "name": "Battleground",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/battleground.webp",
+  "width": 603,
+  "height": 151
+ },
+ {
+  "id": "clashofchampions",
+  "name": "Clash of Champions",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/clashofchampions.webp",
+  "width": 356,
+  "height": 143
+ },
+ {
+  "id": "payback",
+  "name": "Payback",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/payback.webp",
+  "width": 157,
+  "height": 53
+ },
+ {
+  "id": "nomercy",
+  "name": "No Mercy",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/nomercy.webp",
+  "width": 597,
+  "height": 190
+ },
+ {
+  "id": "unforgiven",
+  "name": "Unforgiven",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/unforgiven.webp",
+  "width": 358,
+  "height": 77
+ },
+ {
+  "id": "armageddon",
+  "name": "Armageddon",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/armageddon.webp",
+  "width": 400,
+  "height": 63
+ },
+ {
+  "id": "greatamericanbash",
+  "name": "The Great American Bash",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/greatamericanbash.webp",
+  "width": 400,
+  "height": 210
+ },
+ {
+  "id": "day1",
+  "name": "Day 1",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/day1.webp",
+  "width": 800,
+  "height": 442
+ },
+ {
+  "id": "supershowdown",
+  "name": "Super ShowDown",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/supershowdown.webp",
+  "width": 800,
+  "height": 307
+ },
+ {
+  "id": "greatballsoffire",
+  "name": "Great Balls of Fire",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/greatballsoffire.webp",
+  "width": 606,
+  "height": 293
+ },
+ {
+  "id": "braggingrights",
+  "name": "Bragging Rights",
+  "group": "Classic",
+  "logo": "WWE/PLE/Logos/braggingrights.webp",
+  "width": 800,
+  "height": 369
+ }
+]
