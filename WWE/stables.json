@@ -1,0 +1,317 @@
+[
+ {
+  "id": "alphaacademy",
+  "name": "Alpha Academy",
+  "logo": "WWE/Stables/Logos/alphaacademy.webp",
+  "width": 659,
+  "height": 308
+ },
+ {
+  "id": "americanmade",
+  "name": "American Made",
+  "logo": "WWE/Stables/Logos/americanmade.webp",
+  "width": 460,
+  "height": 454
+ },
+ {
+  "id": "bellatwins",
+  "name": "The Bella Twins",
+  "logo": "WWE/Stables/Logos/bellatwins.webp",
+  "width": 361,
+  "height": 365
+ },
+ {
+  "id": "brothersofdestruction",
+  "name": "Brothers of Destruction",
+  "logo": "WWE/Stables/Logos/brothersofdestruction.webp",
+  "width": 747,
+  "height": 159
+ },
+ {
+  "id": "chaseu",
+  "name": "Chase U",
+  "logo": "WWE/Stables/Logos/chaseu.webp",
+  "width": 194,
+  "height": 267
+ },
+ {
+  "id": "demolition",
+  "name": "Demolition",
+  "logo": "WWE/Stables/Logos/demolition.webp",
+  "width": 800,
+  "height": 172
+ },
+ {
+  "id": "dgenerationx",
+  "name": "D-Generation X",
+  "logo": "WWE/Stables/Logos/dgenerationx.webp",
+  "width": 656,
+  "height": 405
+ },
+ {
+  "id": "diy",
+  "name": "DIY",
+  "logo": "WWE/Stables/Logos/diy.webp",
+  "width": 595,
+  "height": 800
+ },
+ {
+  "id": "dragonleeajstyles",
+  "name": "Dragon Lee & AJ Styles",
+  "logo": "WWE/Stables/Logos/dragonleeajstyles.webp",
+  "width": 770,
+  "height": 800
+ },
+ {
+  "id": "dudleyboyz",
+  "name": "The Dudley Boyz",
+  "logo": "WWE/Stables/Logos/dudleyboyz.webp",
+  "width": 498,
+  "height": 292
+ },
+ {
+  "id": "fatalinfluence",
+  "name": "Fatal Influence",
+  "logo": "WWE/Stables/Logos/fatalinfluence.webp",
+  "width": 356,
+  "height": 257
+ },
+ {
+  "id": "fraxiom",
+  "name": "Fraxiom",
+  "logo": "WWE/Stables/Logos/fraxiom.webp",
+  "width": 800,
+  "height": 116
+ },
+ {
+  "id": "hanktank",
+  "name": "Hank Walker & Tank Ledger",
+  "logo": "WWE/Stables/Logos/hanktank.webp",
+  "width": 796,
+  "height": 197
+ },
+ {
+  "id": "hardyboyz",
+  "name": "The Hardy Boyz",
+  "logo": "WWE/Stables/Logos/hardyboyz.webp",
+  "width": 800,
+  "height": 433
+ },
+ {
+  "id": "hartfoundation",
+  "name": "The Hart Foundation",
+  "logo": "WWE/Stables/Logos/hartfoundation.webp",
+  "width": 459,
+  "height": 447
+ },
+ {
+  "id": "headbangers",
+  "name": "The Headbangers",
+  "logo": "WWE/Stables/Logos/headbangers.webp",
+  "width": 498,
+  "height": 299
+ },
+ {
+  "id": "legadodelfantasma",
+  "name": "Legado del Fantasma",
+  "logo": "WWE/Stables/Logos/legadodelfantasma.webp",
+  "width": 498,
+  "height": 390
+ },
+ {
+  "id": "losamericanos",
+  "name": "Los Americanos",
+  "logo": "WWE/Stables/Logos/losamericanos.webp",
+  "width": 754,
+  "height": 94
+ },
+ {
+  "id": "lwo",
+  "name": "LWO",
+  "logo": "WWE/Stables/Logos/lwo.webp",
+  "width": 461,
+  "height": 316
+ },
+ {
+  "id": "mft",
+  "name": "MFT",
+  "logo": "WWE/Stables/Logos/mft.webp",
+  "width": 729,
+  "height": 346
+ },
+ {
+  "id": "mizmaryse",
+  "name": "The Miz & Maryse",
+  "logo": "WWE/Stables/Logos/mizmaryse.webp",
+  "width": 678,
+  "height": 120
+ },
+ {
+  "id": "motorcitymachineguns",
+  "name": "Motor City Machine Guns",
+  "logo": "WWE/Stables/Logos/motorcitymachineguns.webp",
+  "width": 800,
+  "height": 310
+ },
+ {
+  "id": "naturaldisasters",
+  "name": "The Natural Disasters",
+  "logo": "WWE/Stables/Logos/naturaldisasters.webp",
+  "width": 485,
+  "height": 336
+ },
+ {
+  "id": "newageoutlaws",
+  "name": "New Age Outlaws",
+  "logo": "WWE/Stables/Logos/newageoutlaws.webp",
+  "width": 382,
+  "height": 169
+ },
+ {
+  "id": "noquartercatchcrew",
+  "name": "No Quarter Catch Crew",
+  "logo": "WWE/Stables/Logos/noquartercatchcrew.webp",
+  "width": 800,
+  "height": 487
+ },
+ {
+  "id": "nwo",
+  "name": "nWo",
+  "logo": "WWE/Stables/Logos/nwo.webp",
+  "width": 471,
+  "height": 325
+ },
+ {
+  "id": "prettydeadly",
+  "name": "Pretty Deadly",
+  "logo": "WWE/Stables/Logos/prettydeadly.webp",
+  "width": 446,
+  "height": 297
+ },
+ {
+  "id": "rhiyo",
+  "name": "RHIYO",
+  "logo": "WWE/Stables/Logos/rhiyo.webp",
+  "width": 684,
+  "height": 248
+ },
+ {
+  "id": "steinerbrothers",
+  "name": "The Steiner Brothers",
+  "logo": "WWE/Stables/Logos/steinerbrothers.webp",
+  "width": 332,
+  "height": 153
+ },
+ {
+  "id": "streetprofits",
+  "name": "The Street Profits",
+  "logo": "WWE/Stables/Logos/streetprofits.webp",
+  "width": 478,
+  "height": 201
+ },
+ {
+  "id": "thebloodline",
+  "name": "The Bloodline",
+  "logo": "WWE/Stables/Logos/thebloodline.webp",
+  "width": 800,
+  "height": 172
+ },
+ {
+  "id": "theculling",
+  "name": "The Culling",
+  "logo": "WWE/Stables/Logos/theculling.webp",
+  "width": 707,
+  "height": 164
+ },
+ {
+  "id": "thegreenregime",
+  "name": "The Green Regime",
+  "logo": "WWE/Stables/Logos/thegreenregime.webp",
+  "width": 800,
+  "height": 798
+ },
+ {
+  "id": "thehurtbusiness",
+  "name": "The Hurt Business",
+  "logo": "WWE/Stables/Logos/thehurtbusiness.webp",
+  "width": 800,
+  "height": 787
+ },
+ {
+  "id": "theislanders",
+  "name": "The Islanders",
+  "logo": "WWE/Stables/Logos/theislanders.webp",
+  "width": 526,
+  "height": 172
+ },
+ {
+  "id": "thejudgmentday",
+  "name": "The Judgment Day",
+  "logo": "WWE/Stables/Logos/thejudgmentday.webp",
+  "width": 538,
+  "height": 474
+ },
+ {
+  "id": "thekabukiwarriors",
+  "name": "The Kabuki Warriors",
+  "logo": "WWE/Stables/Logos/thekabukiwarriors.webp",
+  "width": 572,
+  "height": 339
+ },
+ {
+  "id": "thenexus",
+  "name": "The Nexus",
+  "logo": "WWE/Stables/Logos/thenexus.webp",
+  "width": 800,
+  "height": 800
+ },
+ {
+  "id": "theusos",
+  "name": "The Usos",
+  "logo": "WWE/Stables/Logos/theusos.webp",
+  "width": 499,
+  "height": 248
+ },
+ {
+  "id": "thevision",
+  "name": "The Vision",
+  "logo": "WWE/Stables/Logos/thevision.webp",
+  "width": 763,
+  "height": 800
+ },
+ {
+  "id": "thewyattsicks",
+  "name": "The Wyatt Sicks",
+  "logo": "WWE/Stables/Logos/thewyattsicks.webp",
+  "width": 202,
+  "height": 356
+ },
+ {
+  "id": "threeminutewarning",
+  "name": "3 Minute Warning",
+  "logo": "WWE/Stables/Logos/threeminutewarning.webp",
+  "width": 541,
+  "height": 345
+ },
+ {
+  "id": "warraiders",
+  "name": "The War Raiders",
+  "logo": "WWE/Stables/Logos/warraiders.webp",
+  "width": 442,
+  "height": 383
+ },
+ {
+  "id": "wildsamoans",
+  "name": "The Wild Samoans",
+  "logo": "WWE/Stables/Logos/wildsamoans.webp",
+  "width": 800,
+  "height": 366
+ },
+ {
+  "id": "zaruca",
+  "name": "ZaRuca",
+  "logo": "WWE/Stables/Logos/zaruca.webp",
+  "width": 800,
+  "height": 258
+ }
+]

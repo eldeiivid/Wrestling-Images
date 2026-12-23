@@ -6,12 +6,6 @@ Actualizado el 23 de diciembre de 2026. Marcar con `[x]` lo que ya esté en el r
 
 Hoy se ven con su imagen anterior de `wwe-mymg-assets`.
 
-En WWE 2K Universe Tracker (falta guardar la imagen a mano):
-
-- [ ] Alba Fyre (`albafyre`)
-- [ ] Dominik Mysterio (`dominikmysterio`)
-- [ ] Piper Niven (`piperniven`)
-
 Hay que buscarlos en otro sitio, por ejemplo WWE.com:
 
 - [ ] Arianna Grace (`ariannagrace`)
@@ -22,13 +16,32 @@ Hay que buscarlos en otro sitio, por ejemplo WWE.com:
 - [ ] Rayo Americano (`rayoamericano`)
 - [ ] Saquon Shugars (`saquonshugars`)
 
-## Luchadores nuevos, que la app todavía no usa
+## Logos de stables
 
-- [ ] Danhausen (`danhausen`), está en WWE 2K Universe Tracker
+Ya hay 45 en `WWE/Stables/Logos`. Faltan con buena calidad y fondo transparente:
+
+Actuales:
+
+- [ ] The New Day
+- [ ] Birthright
+
+Anteriores:
+
+- [ ] The Shield
+- [ ] Evolution
+- [ ] The Wyatt Family
+- [ ] Imperium
+- [ ] The Undisputed Era
+- [ ] Damage CTRL
+- [ ] Nation of Domination
+- [ ] The Outsiders
+- [ ] Right to Censor
+- [ ] APA
+
+Conviene reemplazar por una versión más grande: Chase U (194 px de ancho) y The Wyatt Sicks (202 px).
 
 ## Siguientes grupos de imágenes
 
-- [ ] Logos de stables, incluidos los que ya no están en WWE
 - [ ] PLEs y PPVs
 - [ ] Shows
 - [ ] Fondos
