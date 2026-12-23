@@ -42,6 +42,13 @@
   "full": "WWE/Roster/Active/full/akiratozawa.webp"
  },
  {
+  "id": "albafyre",
+  "name": "Alba Fyre",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/albafyre.webp",
+  "full": "WWE/Roster/Active/full/albafyre.webp"
+ },
+ {
   "id": "aleisterblack",
   "name": "Aleister Black",
   "group": "Active",
@@ -49,18 +56,18 @@
   "full": "WWE/Roster/Active/full/aleisterblack.webp"
  },
  {
-  "id": "alexshelley",
-  "name": "Alex Shelley",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/alexshelley.webp",
-  "full": "WWE/Roster/Active/full/alexshelley.webp"
- },
- {
   "id": "alexabliss",
   "name": "Alexa Bliss",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/alexabliss.webp",
   "full": "WWE/Roster/Active/full/alexabliss.webp"
+ },
+ {
+  "id": "alexshelley",
+  "name": "Alex Shelley",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/alexshelley.webp",
+  "full": "WWE/Roster/Active/full/alexshelley.webp"
  },
  {
   "id": "alundrablayze",
@@ -147,13 +154,6 @@
   "full": "WWE/Roster/Active/full/axiom.webp"
  },
  {
-  "id": "bfab",
-  "name": "B-Fab",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/bfab.webp",
-  "full": "WWE/Roster/Active/full/bfab.webp"
- },
- {
   "id": "bambambigelow",
   "name": "Bam Bam Bigelow",
   "group": "Legends",
@@ -187,6 +187,13 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/berto.webp",
   "full": "WWE/Roster/Active/full/berto.webp"
+ },
+ {
+  "id": "bfab",
+  "name": "B-Fab",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/bfab.webp",
+  "full": "WWE/Roster/Active/full/bfab.webp"
  },
  {
   "id": "biancabelair",
@@ -448,25 +455,18 @@
   "full": "WWE/Roster/Active/full/cruzdeltoro.webp"
  },
  {
-  "id": "dvondudley",
-  "name": "D-Von Dudley",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/dvondudley.webp",
-  "full": "WWE/Roster/Legends/full/dvondudley.webp"
- },
- {
-  "id": "dlobrown",
-  "name": "D'Lo Brown",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/dlobrown.webp",
-  "full": "WWE/Roster/Legends/full/dlobrown.webp"
- },
- {
   "id": "damianpriest",
   "name": "Damian Priest",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/damianpriest.webp",
   "full": "WWE/Roster/Active/full/damianpriest.webp"
+ },
+ {
+  "id": "danhausen",
+  "name": "Danhausen",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/danhausen.webp",
+  "full": "WWE/Roster/Active/full/danhausen.webp"
  },
  {
   "id": "demonfinnbalor",
@@ -497,11 +497,25 @@
   "full": "WWE/Roster/Legends/full/diesel.webp"
  },
  {
+  "id": "dlobrown",
+  "name": "D'Lo Brown",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dlobrown.webp",
+  "full": "WWE/Roster/Legends/full/dlobrown.webp"
+ },
+ {
   "id": "doinktheclown",
   "name": "Doink The Clown",
   "group": "Legends",
   "torso": "WWE/Roster/Legends/torso/doinktheclown.webp",
   "full": "WWE/Roster/Legends/full/doinktheclown.webp"
+ },
+ {
+  "id": "dominikmysterio",
+  "name": "Dominik Mysterio",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/dominikmysterio.webp",
+  "full": "WWE/Roster/Active/full/dominikmysterio.webp"
  },
  {
   "id": "dragonlee",
@@ -532,6 +546,13 @@
   "full": "WWE/Roster/Legends/full/dustyrhodes.webp"
  },
  {
+  "id": "dvondudley",
+  "name": "D-Von Dudley",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/dvondudley.webp",
+  "full": "WWE/Roster/Legends/full/dvondudley.webp"
+ },
+ {
   "id": "earthquake",
   "name": "Earthquake",
   "group": "Legends",
@@ -551,6 +572,13 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/elgrandeamericano.webp",
   "full": "WWE/Roster/Active/full/elgrandeamericano.webp"
+ },
+ {
+  "id": "elgrandeamericanooriginal",
+  "name": "\"Original\" El Grande Americano",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/elgrandeamericanooriginal.webp",
+  "full": "WWE/Roster/Active/full/elgrandeamericanooriginal.webp"
  },
  {
   "id": "elhijodelvikingo",
@@ -616,13 +644,6 @@
   "full": "WWE/Roster/Active/full/fallonhenley.webp"
  },
  {
-  "id": "thefiend",
-  "name": "The Fiend",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/thefiend.webp",
-  "full": "WWE/Roster/Legends/full/thefiend.webp"
- },
- {
   "id": "finnbalor",
   "name": "Finn Bálor",
   "group": "Active",
@@ -656,20 +677,6 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/graysonwaller.webp",
   "full": "WWE/Roster/Active/full/graysonwaller.webp"
- },
- {
-  "id": "thegreatkhali",
-  "name": "The Great Khali",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/thegreatkhali.webp",
-  "full": "WWE/Roster/Legends/full/thegreatkhali.webp"
- },
- {
-  "id": "thegreatmuta",
-  "name": "The Great Muta",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/thegreatmuta.webp",
-  "full": "WWE/Roster/Legends/full/thegreatmuta.webp"
  },
  {
   "id": "gunther",
@@ -714,25 +721,11 @@
   "full": "WWE/Roster/Legends/full/hunterhearsthelmsley.webp"
  },
  {
-  "id": "thehurricane",
-  "name": "The Hurricane",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/thehurricane.webp",
-  "full": "WWE/Roster/Legends/full/thehurricane.webp"
- },
- {
   "id": "iljadragunov",
   "name": "Ilja Dragunov",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/iljadragunov.webp",
   "full": "WWE/Roster/Active/full/iljadragunov.webp"
- },
- {
-  "id": "theironsheik",
-  "name": "The Iron Sheik",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/theironsheik.webp",
-  "full": "WWE/Roster/Legends/full/theironsheik.webp"
  },
  {
   "id": "ivar",
@@ -826,13 +819,6 @@
   "full": "WWE/Roster/Active/full/jdmcdonagh.webp"
  },
  {
-  "id": "jevonevans",
-  "name": "Je'Von Evans",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/jevonevans.webp",
-  "full": "WWE/Roster/Active/full/jevonevans.webp"
- },
- {
   "id": "jeanpaullevesque",
   "name": "Jean-Paul Levesque",
   "group": "Legends",
@@ -861,18 +847,18 @@
   "full": "WWE/Roster/Legends/full/jesseventura.webp"
  },
  {
+  "id": "jevonevans",
+  "name": "Je'Von Evans",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/jevonevans.webp",
+  "full": "WWE/Roster/Active/full/jevonevans.webp"
+ },
+ {
   "id": "jeyuso",
   "name": "Jey Uso",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/jeyuso.webp",
   "full": "WWE/Roster/Active/full/jeyuso.webp"
- },
- {
-  "id": "jimneidhart",
-  "name": "Jim Neidhart",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/jimneidhart.webp",
-  "full": "WWE/Roster/Legends/full/jimneidhart.webp"
  },
  {
   "id": "jimmyhart",
@@ -887,6 +873,13 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/jimmyuso.webp",
   "full": "WWE/Roster/Active/full/jimmyuso.webp"
+ },
+ {
+  "id": "jimneidhart",
+  "name": "Jim Neidhart",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/jimneidhart.webp",
+  "full": "WWE/Roster/Legends/full/jimneidhart.webp"
  },
  {
   "id": "joaquinwilde",
@@ -1036,6 +1029,13 @@
   "full": "WWE/Roster/Legends/full/kurtangle.webp"
  },
  {
+  "id": "ladyshani",
+  "name": "Lady Shani",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/ladyshani.webp",
+  "full": "WWE/Roster/Active/full/ladyshani.webp"
+ },
+ {
   "id": "laknight",
   "name": "LA Knight",
   "group": "Active",
@@ -1050,13 +1050,6 @@
   "full": "WWE/Roster/Active/full/laparka.webp"
  },
  {
-  "id": "ladyshani",
-  "name": "Lady Shani",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/ladyshani.webp",
-  "full": "WWE/Roster/Active/full/ladyshani.webp"
- },
- {
   "id": "lashlegend",
   "name": "Lash Legend",
   "group": "Active",
@@ -1064,18 +1057,18 @@
   "full": "WWE/Roster/Active/full/lashlegend.webp"
  },
  {
-  "id": "lexluger",
-  "name": "Lex Luger",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/lexluger.webp",
-  "full": "WWE/Roster/Legends/full/lexluger.webp"
- },
- {
   "id": "lexisking",
   "name": "Lexis King",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/lexisking.webp",
   "full": "WWE/Roster/Active/full/lexisking.webp"
+ },
+ {
+  "id": "lexluger",
+  "name": "Lex Luger",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/lexluger.webp",
+  "full": "WWE/Roster/Legends/full/lexluger.webp"
  },
  {
   "id": "lita",
@@ -1118,13 +1111,6 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/lyravalkyria.webp",
   "full": "WWE/Roster/Active/full/lyravalkyria.webp"
- },
- {
-  "id": "randysavage",
-  "name": "Randy Savage",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/randysavage.webp",
-  "full": "WWE/Roster/Legends/full/randysavage.webp"
  },
  {
   "id": "mankind",
@@ -1197,13 +1183,6 @@
   "full": "WWE/Roster/Legends/full/misselizabeth.webp"
  },
  {
-  "id": "themiz",
-  "name": "The Miz",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/themiz.webp",
-  "full": "WWE/Roster/Active/full/themiz.webp"
- },
- {
   "id": "mollyholly",
   "name": "Molly Holly",
   "group": "Legends",
@@ -1244,13 +1223,6 @@
   "group": "Legends",
   "torso": "WWE/Roster/Legends/torso/mrperfect.webp",
   "full": "WWE/Roster/Legends/full/mrperfect.webp"
- },
- {
-  "id": "paulorndorff",
-  "name": "Paul Orndorff",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/paulorndorff.webp",
-  "full": "WWE/Roster/Legends/full/paulorndorff.webp"
  },
  {
   "id": "mylesborne",
@@ -1351,13 +1323,6 @@
   "full": "WWE/Roster/Active/full/omos.webp"
  },
  {
-  "id": "elgrandeamericanooriginal",
-  "name": "\"Original\" El Grande Americano",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/elgrandeamericanooriginal.webp",
-  "full": "WWE/Roster/Active/full/elgrandeamericanooriginal.webp"
- },
- {
   "id": "otis",
   "name": "Otis",
   "group": "Active",
@@ -1393,6 +1358,13 @@
   "full": "WWE/Roster/Managers/full/paulheyman.webp"
  },
  {
+  "id": "paulorndorff",
+  "name": "Paul Orndorff",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/paulorndorff.webp",
+  "full": "WWE/Roster/Legends/full/paulorndorff.webp"
+ },
+ {
   "id": "penta",
   "name": "Penta",
   "group": "Active",
@@ -1407,18 +1379,18 @@
   "full": "WWE/Roster/Active/full/petedunne.webp"
  },
  {
+  "id": "piperniven",
+  "name": "Piper Niven",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/piperniven.webp",
+  "full": "WWE/Roster/Active/full/piperniven.webp"
+ },
+ {
   "id": "psychoclown",
   "name": "Psycho Clown",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/psychoclown.webp",
   "full": "WWE/Roster/Active/full/psychoclown.webp"
- },
- {
-  "id": "rtruth",
-  "name": "R-Truth",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/rtruth.webp",
-  "full": "WWE/Roster/Active/full/rtruth.webp"
  },
  {
   "id": "randyorton",
@@ -1428,18 +1400,18 @@
   "full": "WWE/Roster/Active/full/randyorton.webp"
  },
  {
+  "id": "randysavage",
+  "name": "Randy Savage",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/randysavage.webp",
+  "full": "WWE/Roster/Legends/full/randysavage.webp"
+ },
+ {
   "id": "raquelrodriguez",
   "name": "Raquel Rodriguez",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/raquelrodriguez.webp",
   "full": "WWE/Roster/Active/full/raquelrodriguez.webp"
- },
- {
-  "id": "rickrude",
-  "name": "Rick Rude",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/rickrude.webp",
-  "full": "WWE/Roster/Legends/full/rickrude.webp"
  },
  {
   "id": "razorramon",
@@ -1468,6 +1440,13 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/rhearipley.webp",
   "full": "WWE/Roster/Active/full/rhearipley.webp"
+ },
+ {
+  "id": "rickrude",
+  "name": "Rick Rude",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/rickrude.webp",
+  "full": "WWE/Roster/Legends/full/rickrude.webp"
  },
  {
   "id": "ricksteiner",
@@ -1512,18 +1491,18 @@
   "full": "WWE/Roster/Legends/full/robvandam.webp"
  },
  {
-  "id": "therock",
-  "name": "The Rock",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/therock.webp",
-  "full": "WWE/Roster/Legends/full/therock.webp"
- },
- {
   "id": "rockymaivia",
   "name": "Rocky Maivia",
   "group": "Legends",
   "torso": "WWE/Roster/Legends/torso/rockymaivia.webp",
   "full": "WWE/Roster/Legends/full/rockymaivia.webp"
+ },
+ {
+  "id": "roddypiper",
+  "name": "Roddy Piper",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/roddypiper.webp",
+  "full": "WWE/Roster/Legends/full/roddypiper.webp"
  },
  {
   "id": "romanreigns",
@@ -1540,13 +1519,6 @@
   "full": "WWE/Roster/Legends/full/rosey.webp"
  },
  {
-  "id": "roddypiper",
-  "name": "Roddy Piper",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/roddypiper.webp",
-  "full": "WWE/Roster/Legends/full/roddypiper.webp"
- },
- {
   "id": "roxanneperez",
   "name": "Roxanne Perez",
   "group": "Active",
@@ -1559,6 +1531,13 @@
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/roycekeys.webp",
   "full": "WWE/Roster/Active/full/roycekeys.webp"
+ },
+ {
+  "id": "rtruth",
+  "name": "R-Truth",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/rtruth.webp",
+  "full": "WWE/Roster/Active/full/rtruth.webp"
  },
  {
   "id": "rusev",
@@ -1666,18 +1645,18 @@
   "full": "WWE/Roster/Legends/full/smash.webp"
  },
  {
-  "id": "solruca",
-  "name": "Sol Ruca",
-  "group": "Active",
-  "torso": "WWE/Roster/Active/torso/solruca.webp",
-  "full": "WWE/Roster/Active/full/solruca.webp"
- },
- {
   "id": "solosikoa",
   "name": "Solo Sikoa",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/solosikoa.webp",
   "full": "WWE/Roster/Active/full/solosikoa.webp"
+ },
+ {
+  "id": "solruca",
+  "name": "Sol Ruca",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/solruca.webp",
+  "full": "WWE/Roster/Active/full/solruca.webp"
  },
  {
   "id": "stacykeibler",
@@ -1778,11 +1757,60 @@
   "full": "WWE/Roster/Active/full/theahail.webp"
  },
  {
+  "id": "thefiend",
+  "name": "The Fiend",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thefiend.webp",
+  "full": "WWE/Roster/Legends/full/thefiend.webp"
+ },
+ {
+  "id": "thegreatkhali",
+  "name": "The Great Khali",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thegreatkhali.webp",
+  "full": "WWE/Roster/Legends/full/thegreatkhali.webp"
+ },
+ {
+  "id": "thegreatmuta",
+  "name": "The Great Muta",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thegreatmuta.webp",
+  "full": "WWE/Roster/Legends/full/thegreatmuta.webp"
+ },
+ {
+  "id": "thehurricane",
+  "name": "The Hurricane",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/thehurricane.webp",
+  "full": "WWE/Roster/Legends/full/thehurricane.webp"
+ },
+ {
+  "id": "theironsheik",
+  "name": "The Iron Sheik",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/theironsheik.webp",
+  "full": "WWE/Roster/Legends/full/theironsheik.webp"
+ },
+ {
+  "id": "themiz",
+  "name": "The Miz",
+  "group": "Active",
+  "torso": "WWE/Roster/Active/torso/themiz.webp",
+  "full": "WWE/Roster/Active/full/themiz.webp"
+ },
+ {
   "id": "theodorelong",
   "name": "Theodore Long",
   "group": "Legends",
   "torso": "WWE/Roster/Legends/torso/theodorelong.webp",
   "full": "WWE/Roster/Legends/full/theodorelong.webp"
+ },
+ {
+  "id": "therock",
+  "name": "The Rock",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/therock.webp",
+  "full": "WWE/Roster/Legends/full/therock.webp"
  },
  {
   "id": "thrasher",
@@ -1946,18 +1974,18 @@
   "full": "WWE/Roster/Active/full/wrensinclair.webp"
  },
  {
-  "id": "xpac",
-  "name": "X-Pac",
-  "group": "Legends",
-  "torso": "WWE/Roster/Legends/torso/xpac.webp",
-  "full": "WWE/Roster/Legends/full/xpac.webp"
- },
- {
   "id": "xavierwoods",
   "name": "Xavier Woods",
   "group": "Active",
   "torso": "WWE/Roster/Active/torso/xavierwoods.webp",
   "full": "WWE/Roster/Active/full/xavierwoods.webp"
+ },
+ {
+  "id": "xpac",
+  "name": "X-Pac",
+  "group": "Legends",
+  "torso": "WWE/Roster/Legends/torso/xpac.webp",
+  "full": "WWE/Roster/Legends/full/xpac.webp"
  },
  {
   "id": "yokozuna",
